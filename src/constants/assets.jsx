@@ -63,6 +63,17 @@ import divyaSinghal from '../assets/images/committee/divyaSinghal.jpg';
 import harshadPurandare from '../assets/images/committee/harshadPurandare.jpg';
 import slGupta from '../assets/images/committee/slGupta.jpg';
 
+// --- Conference Leadership & Committee Chairs Photos ---
+import pritiPandey from '../assets/images/committee/pritiPandey.png';
+import dkPandey from '../assets/images/committee/dkPandey.png';
+import parulSharda from '../assets/images/committee/parulSharda.png';
+import ruchiKushwah from '../assets/images/committee/ruchiKushwah.jpg';
+import sheetalJaldhari from '../assets/images/committee/sheetalJaldhari.png';
+import rohitJoshi from '../assets/images/committee/rohitJoshi.png';
+import pragyaKesari from '../assets/images/committee/pragyaKesari.png';
+import bindiyaTater from '../assets/images/committee/bindiyaTater.png';
+import amritaBaid from '../assets/images/committee/amritaBaid.jpg';
+
 // --- Documents ---
 // PDFs are served from public/ to avoid webpack corrupting binary files.
 const brochurePDF = `${process.env.PUBLIC_URL}/documents/ICAISET-2027-Brochure.pdf`;
@@ -138,4 +149,13 @@ export const committeePhotos = {
   divyaSinghal,
   harshadPurandare,
   slGupta,
+  pritiPandey,
+  dkPandey,
+  parulSharda,
+  ruchiKushwah,
+  sheetalJaldhari,
+  rohitJoshi,
+  pragyaKesari,
+  bindiyaTater,
+  amritaBaid,
 };
