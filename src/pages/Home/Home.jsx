@@ -91,7 +91,7 @@ const HomePage = () => {
                         <h2 className="hp-heading bodyFont2">Background &amp; Rationale</h2>
                         <div className="hp-heading-bar" />
                         <p className="hp-scope-body">
-                            The <strong>International Conference on Convergence of AI, Start-Up, Disruptive Technologies and Sustainability for Resilient and Future-Ready Organizations (IC-AISET-2027)</strong> is proposed as a flagship global event to be held on <strong>05–06 January 2027</strong> in a hybrid mode.
+                            The <strong>International Conference on Convergence of AI, Start-Up, Disruptive Technologies and Sustainability for Resilient and Future-Ready Organizations (IC-AISET-2027)</strong> is proposed as a flagship global event to be held on <strong>22–23 January 2027</strong> in a hybrid mode.
                         </p>
                         <p className="hp-scope-body" style={{ marginTop: '12px' }}>
                             Organized by the <strong>Faculty of Management Studies, Medi-Caps University, Indore</strong>, the conference brings together researchers, academicians, industry leaders, policymakers, entrepreneurs, and scholars to explore emerging frontiers in AI, ESG sustainability, FinTech, and innovative governance. Aligned with <em>Digital India, Startup India, NEP 2020, Viksit Bharat @2047, and the UN Sustainable Development Goals</em>, it fosters cross-border interdisciplinary research and actionable frameworks.

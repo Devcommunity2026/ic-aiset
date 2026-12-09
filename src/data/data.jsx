@@ -15,16 +15,16 @@ export const conferenceInfo = {
   edition: 'Flagship Edition',
   fullName: 'International Conference on Convergence of AI, Start-Up, Disruptive Technologies and Sustainability for Resilient and Future-Ready Organizations',
   abbreviation: 'IC-AISET-2027',
-  dates: 'January 05-06, 2027',
+  dates: '22–23 January 2027',
   year: '2027',
   mode: 'Hybrid (In-Person + Virtual)',
   organizer: 'Faculty of Management Studies',
   university: 'Medicaps University, Indore, M.P., India',
   address: 'A.B. Road, Pigdamber, Rau, Indore - 453331, M.P., India',
-  phones: ['+91-731-3111500', '+91-731-3111501'],
+  phones: ['+91 9284222597', '+91-731-3111500'],
   email: 'icaiset@medicaps.ac.in',
-  proceedings: 'Full peer-reviewed proceedings with ISBN (Q1 2027)',
-  bookVolume: "Springer / Taylor & Francis: 'AI, Disruptive Technologies & Future Organizations' (Q2 2027)",
+  proceedings: 'Proposed peer-reviewed conference proceedings with ISBN',
+  bookVolume: "Proposed edited book publication with Springer / Taylor & Francis under the theme 'AI, Disruptive Technologies & Future Organizations'",
   journals: 'Special issues in ABDC / Scopus / WoS indexed journals',
 };
 
@@ -34,7 +34,7 @@ export const conferenceInfo = {
 export const heroContent = {
   heading: 'International Conference on Convergence of AI, Start-Up, Disruptive Technologies and Sustainability for Resilient and Future-Ready Organizations',
   shortName: 'IC-AISET-2027',
-  dates: 'January 05-06, 2027',
+  dates: '22–23 January 2027',
   mode: 'Hybrid (In-Person + Virtual)',
   organizer: 'Faculty of Management Studies, Medicaps University, Indore, M.P, India',
   tagline: 'Advancing Evidence-Based, Interdisciplinary Knowledge for a Sustainable Global Economy',
@@ -54,14 +54,15 @@ export const navLinks = [
 ];
 
 // ──────────────────────────────────────────────
-// Important Dates (from DOCX Section 12)
+// Important Dates
 // ──────────────────────────────────────────────
 export const importantDates = [
-  { id: 'abstract', label: 'Call for Abstract', date: 'October 30, 2026', icon: 'fa-bullhorn' },
-  { id: 'earlyBird', label: 'Early-Bird Registration', date: 'November 15, 2026', icon: 'fa-hourglass-half' },
-  { id: 'regularReg', label: 'Regular Registration Deadline', date: 'December 10, 2026', icon: 'fa-id-card' },
-  { id: 'confDay1', label: 'Main Conference (Day 1)', date: 'January 05, 2027', icon: 'fa-chalkboard-user' },
-  { id: 'confDay2', label: 'Main Conference (Day 2)', date: 'January 06, 2027', icon: 'fa-award' },
+  { id: 'abstract', label: 'Call for Abstracts', date: '8 December 2026', icon: 'fa-bullhorn' },
+  { id: 'earlyBird', label: 'Early-Bird Registration', date: '28 December 2026', icon: 'fa-hourglass-half' },
+  { id: 'regularReg', label: 'Regular Registration', date: '10 January 2027', icon: 'fa-id-card' },
+  { id: 'colloquium', label: 'Doctoral Colloquium', date: '22 January 2027', icon: 'fa-graduation-cap' },
+  { id: 'confDay1', label: 'Main Conference – Day 1', date: '22 January 2027', icon: 'fa-chalkboard-user' },
+  { id: 'confDay2', label: 'Main Conference – Day 2', date: '23 January 2027', icon: 'fa-award' },
 ];
 
 // ──────────────────────────────────────────────
@@ -70,9 +71,9 @@ export const importantDates = [
 export const contactInfo = {
   email: 'icaiset@medicaps.ac.in',
   contacts: [
-    { purpose: 'For Paper & Abstract Submission', name: 'Conference Organizing Secretariat', phone: '+91-731-3111500' },
-    { purpose: 'For Doctoral Colloquium & Registration', name: 'Faculty of Management Studies', phone: '+91-731-3111501' },
-    { purpose: 'For Hospitality & Event Coordination', name: 'Organizing Committee Desk', phone: '+91 9669385567' },
+    { purpose: 'Conference Queries & Assistance', name: 'Prof. Sadiya Mansuri', phone: '+91 9284222597' },
+    { purpose: 'For Paper & Abstract Submission', name: 'Faculty of Management Studies', phone: '+91-731-3111500' },
+    { purpose: 'For Registration & General Inquiries', name: 'Medicaps University, Indore', phone: '+91-731-3111501' },
   ],
 };
 
@@ -110,9 +111,9 @@ export const venueInfo = {
 // ──────────────────────────────────────────────
 export const committeeStatus = {
   isAnnounced: true,
-  statusBadge: 'Organizing Leadership & Advisory Committee',
-  title: 'Committees & Advisory Board',
-  additionalMembersNote: 'Departmental working committees and track chairs will be announced soon.',
+  statusBadge: 'Organizing Leadership & Committees',
+  title: 'Conference Committees & Organising Team',
+  additionalMembersNote: '',
   inquiryEmail: 'icaiset@medicaps.ac.in',
 };
 
@@ -128,28 +129,18 @@ export const committeeData = {
     { name: 'Prof. D.K. Patnaik', designation: 'Vice Chancellor', image: committeePhotos.dkPatnaik },
     { name: 'Prof. Birajashis Pattnaik', designation: 'Pro Vice Chancellor', image: committeePhotos.birajashisPattnaik },
   ],
-  generalChair: [
-    { name: 'Dr. Ratnesh Litoriya', designation: 'Associate Dean of Engineering (Computing)', image: committeePhotos.ratneshLitoriya },
+  conferenceLeadership: [
+    { name: 'Prof. Priti Pandey', designation: 'Conference Chair', image: committeePhotos.pritiPandey },
+    { name: 'Prof. D. K. Pandey', designation: 'Steering Committee Chair', image: committeePhotos.dkPandey },
+    { name: 'Prof. Parul Sharda', designation: 'Conference Convenor', image: committeePhotos.parulSharda },
+    { name: 'Prof. Ruchi Kushwah', designation: 'Conference Co-Convenor', image: committeePhotos.ruchiKushwah },
+    { name: 'Prof. Sheetal Jaldhari', designation: 'Conference Coordinator', image: committeePhotos.sheetalJaldhari },
+    { name: 'Prof. Rohit Joshi', designation: 'Conference Coordinator', image: committeePhotos.rohitJoshi },
   ],
-  generalCoChairs: [
-    { name: 'Dr. Ajay Kulkarni', designation: 'Associate Dean of Engineering (Core)', image: committeePhotos.ajayKulkarni },
-    { name: 'Dr. Kailash Chandra Bandhu', designation: 'Head of Department, CSE', image: committeePhotos.kailashBandhu },
-    { name: 'Dr. Prashant Panse', designation: 'Associate Dean, Digitalization', image: committeePhotos.prashantPanse },
-  ],
-  publicationChairs: [
-    { name: 'Dr. Sonu Kumar', designation: 'Publication Chair', image: committeePhotos.sonuKumar },
-  ],
-  financeChair: [
-    { name: 'Prof. Rudresh Shah', designation: 'Finance Chair', image: committeePhotos.rudreshShah },
-  ],
-  publicityChair: [
-    { name: 'Dr. Latika Jindal', designation: 'Publicity Chair', image: committeePhotos.latikaJindal },
-  ],
-  technicalProgramChair: [
-    { name: 'Dr. Sanket Gupta', designation: 'Technical Program Committee Chair', image: committeePhotos.sanketGupta },
-  ],
-  executiveChair: [
-    { name: 'Prof. Ashish Sharma', designation: 'Executive Committee Chair', image: committeePhotos.ashishSharma },
+  committeeChairs: [
+    { name: 'Prof. Pragya Kesari', designation: 'Technical Session Committee Chair', image: committeePhotos.pragyaKesari },
+    { name: 'Prof. Bindiya Tater', designation: 'Scientific & Review Committee Chair', image: committeePhotos.bindiyaTater },
+    { name: 'Prof. Amrita Baid', designation: 'Publication Committee Chair', image: committeePhotos.amritaBaid },
   ],
   advisoryCommittee: [
     {
@@ -193,51 +184,120 @@ export const committeeData = {
       image: committeePhotos.slGupta,
     },
   ],
-  advisoryCouncil: [
-    {
-      name: 'Prof. Debasish Maitra',
-      designation: 'Professor, IIM Indore',
-      image: committeePhotos.debasishMaitra,
-    },
-    {
-      name: 'Prof. Ashish Sadh',
-      designation: 'Professor, IIM Indore',
-      image: committeePhotos.ashishSadh,
-    },
-    {
-      name: 'Prof. Emmanuel Awuor',
-      designation: 'Professor, Management University of Africa, Nairobi, Kenya',
-      image: committeePhotos.emmanuelAwuor,
-    },
-    {
-      name: 'Prof. Amiya Kumar Mohapatra',
-      designation: 'Professor & Dean (Research), Jaipuria Institute of Management, Indore',
-      image: committeePhotos.amiyaKumar,
-    },
-    {
-      name: 'Ms. Madhu Jasola',
-      designation: 'Consultant, Apex Services International, New Delhi',
-      image: committeePhotos.madhuJasola,
-    },
-    {
-      name: 'Prof. Divya Singhal',
-      designation: 'Professor, Goa Institute of Management',
-      image: committeePhotos.divyaSinghal,
-    },
-    {
-      name: 'Mr. Harshad Purandare',
-      designation: 'Product Manager, Google Research',
-      image: committeePhotos.harshadPurandare,
-    },
-    {
-      name: 'Prof. S. L. Gupta',
-      designation: 'Professor, Birla Institute of Technology, Noida',
-      image: committeePhotos.slGupta,
-    },
-  ],
 };
 
-// Text-only advisory & working committees (Announced Soon / to be provided later)
+export const conferenceCommittees = [
+  {
+    id: 'organising',
+    title: 'Organising Committee',
+    icon: 'fa-sitemap',
+    members: [
+      'Prof. Sneha Raghuvanshi',
+      'Prof. Richa Pareek',
+      'Prof. Sadiya Mansuri',
+    ],
+  },
+  {
+    id: 'technical-session',
+    title: 'Technical Session Committee',
+    icon: 'fa-chalkboard-user',
+    members: [
+      'Prof. Seema Ghadge',
+      'Prof. Sheel Kumar Hans',
+      'Prof. Yashashvi Jaiswal',
+      'Prof. Anupriya Soni',
+    ],
+  },
+  {
+    id: 'scientific-review',
+    title: 'Scientific & Review Committee',
+    icon: 'fa-magnifying-glass-chart',
+    members: [
+      'Prof. Aniket Sane',
+      'Prof. Ashutosh Jha',
+      'Prof. Shivam Bhardwaj',
+      'Prof. Gunjali Trivedi',
+    ],
+  },
+  {
+    id: 'publication',
+    title: 'Publication Committee',
+    icon: 'fa-book-open-reader',
+    members: [
+      'Prof. Shweta Pandit',
+      'Prof. Shilpa Raghuwanshi',
+      'Prof. Hemant Malviya',
+      'Prof. Neha Prajapati',
+    ],
+  },
+  {
+    id: 'finance-sponsorship',
+    title: 'Finance & Sponsorship Committee',
+    icon: 'fa-coins',
+    members: [
+      'Prof. Saket Rathi',
+      'Prof. Samir Dubey',
+      'Prof. Naveen Upadhyay',
+      'Prof. Navin Sharma',
+    ],
+  },
+  {
+    id: 'publicity-promotion',
+    title: 'Publicity & Promotion Committee',
+    icon: 'fa-bullhorn',
+    members: [
+      'Prof. Kanak Patidar',
+      'Prof. Sagar Yadav',
+      'Prof. Awantika Garg',
+      'Prof. Tanisha Agrawal',
+    ],
+  },
+  {
+    id: 'hospitality-accommodation',
+    title: 'Hospitality & Accommodation Committee',
+    icon: 'fa-hotel',
+    members: [
+      'Prof. Gunjan Baheti',
+      'Prof. Sushil Laddhu',
+      'Prof. Shikha Kumrawat',
+      'Prof. Eshita Sahu',
+    ],
+  },
+  {
+    id: 'registration',
+    title: 'Registration Committee',
+    icon: 'fa-id-card-clip',
+    members: [
+      'Prof. CS Dipti Sharma',
+      'Prof. Shweta Pandit',
+      'Prof. Priyanka Gupta',
+      'Prof. Neha Toshniwal',
+    ],
+  },
+  {
+    id: 'technical-it',
+    title: 'Technical & IT Support Committee',
+    icon: 'fa-laptop-code',
+    members: [
+      'Prof. Shubanshu Naik',
+      'Prof. Shilpi Patil',
+      'Prof. Nikita Rathore',
+      'Kamini Bhuriya',
+    ],
+  },
+  {
+    id: 'participation-support',
+    title: 'Participation Support & Coordination Committee',
+    icon: 'fa-handshake-angle',
+    members: [
+      'Prof. Mrigakshi Trivedi',
+      'Prof. Harshal Jain',
+      'Prof. Vidhi Sadh',
+    ],
+  },
+];
+
+// Legacy exports kept empty for backwards compatibility
 export const programChair = [];
 export const workingCommittee = [];
 export const internationalAdvisoryCommittee1 = [];
@@ -254,21 +314,21 @@ export const previousConferences = [
 ];
 
 // ──────────────────────────────────────────────
-// Registration Fees (Aligned with DOCX Participant Categories)
+// Registration Fees
 // ──────────────────────────────────────────────
+export const registrationUrl = 'https://medicaps.pod.ai/d/kiNdHC/miscellaneous-payments/?display=outsider';
+
 export const registrationFees = [
-  { category: 'Academic Researchers (Faculty & Academicians)', indian: 'INR 5000/-', international: 'USD 150' },
-  { category: 'Research Scholars & PhD Students', indian: 'INR 3500/-', international: 'USD 100' },
-  { category: 'Industry Professionals (CXOs, Managers, Consultants)', indian: 'INR 8000/-', international: 'USD 250' },
-  { category: 'Students (UG / PG Delegates)', indian: 'INR 2500/-', international: 'USD 80' },
+  { category: 'Internal Participants / Research Scholars', earlyBird: '₹1,500', regular: '₹2,000' },
+  { category: 'External Academicians', earlyBird: '₹2,000', regular: '₹2,500' },
+  { category: 'Industry Experts / Professionals', earlyBird: '₹3,000', regular: '₹3,500' },
+  { category: 'Students', earlyBird: '₹500', regular: '₹750' },
 ];
 
 // ──────────────────────────────────────────────
 // Attendee Registration Fees
 // ──────────────────────────────────────────────
-export const attendeeRegistrationFees = [
-  { category: 'Registration for Attendees / Observers (Non-Author)', indian: 'INR 1500/-', international: 'USD 100' },
-];
+export const attendeeRegistrationFees = [];
 
 // ──────────────────────────────────────────────
 // Vision, Mission & Objectives (from DOCX Sections 3, 4, 5)
@@ -364,23 +424,23 @@ export const doctoralColloquium = {
 };
 
 // ──────────────────────────────────────────────
-// Publication Plan (from DOCX Section 10)
+// Publication Plan
 // ──────────────────────────────────────────────
 export const publicationPlan = [
   {
     channel: 'Conference Proceedings (ISBN)',
-    details: 'Full peer-reviewed proceedings with registered ISBN.',
-    timeline: 'Q1 2027'
+    details: 'Proposed peer-reviewed conference proceedings with ISBN.',
+    timeline: 'Subject to Review'
   },
   {
-    channel: 'Edited Book Vol. 1',
-    details: "Springer / Taylor & Francis: 'AI, Disruptive Technologies & Future Organizations'",
-    timeline: 'Q2 2027'
+    channel: 'Edited Book Volume',
+    details: 'Proposed edited book publication with Springer / Taylor & Francis under the theme "AI, Disruptive Technologies & Future Organizations".',
+    timeline: 'Subject to Publisher Evaluation'
   },
   {
     channel: 'Special Journal Issues',
-    details: 'Selected papers submitted for publication in ABDC / SCOPUS / WoS indexed journals within 12 months.',
-    timeline: 'Within 12 Months'
+    details: 'Selected contributions may also be considered for ABDC / SCOPUS / WoS indexed journal opportunities.',
+    timeline: 'Subject to Review & Selection'
   }
 ];
 
@@ -431,9 +491,9 @@ export const paperSubmissionInfo = {
   isOpen: true,
   contactEmail: 'icaiset@medicaps.ac.in',
   deadlines: [
-    { id: 'abstract', label: 'Call for Abstract', date: 'October 30, 2026', icon: 'fa-bullhorn' },
-    { id: 'earlyBird', label: 'Early-Bird Registration', date: 'November 15, 2026', icon: 'fa-hourglass-half' },
-    { id: 'regularReg', label: 'Regular Registration Deadline', date: 'December 10, 2026', icon: 'fa-id-card' },
+    { id: 'abstract', label: 'Call for Abstracts', date: '8 December 2026', icon: 'fa-bullhorn' },
+    { id: 'earlyBird', label: 'Early-Bird Registration Deadline', date: '28 December 2026', icon: 'fa-hourglass-half' },
+    { id: 'regularReg', label: 'Regular Registration Deadline', date: '10 January 2027', icon: 'fa-id-card' },
   ]
 };
 
@@ -494,7 +554,7 @@ export const submissionSteps = [
 ];
 
 // ──────────────────────────────────────────────
-// Conference Tracks (from DOCX Section 7)
+// Conference Tracks
 // ──────────────────────────────────────────────
 export const conferenceTracks = [
   {
@@ -502,14 +562,14 @@ export const conferenceTracks = [
     title: 'AI, Innovation and Disruptive Business Transformation',
     icon: 'fa-brain',
     topics: [
-      'Artificial Intelligence & Enterprise Strategy',
-      'Disruptive Innovation & Agile Business Models',
-      'Robotic Process Automation & Workflow Intelligence',
-      'Generative AI in Corporate Management',
-      'Big Data Analytics & Business Intelligence',
-      'Digital Transformation & Organizational Agility',
-      'Technology Commercialization & Scaling',
-      'Data-Driven Strategic Decision Making',
+      'Artificial Intelligence and Machine Learning',
+      'Generative AI and Business Applications',
+      'AI-driven Decision Making',
+      'Digital Transformation and Emerging Technologies',
+      'Start-up Ecosystems and Entrepreneurship',
+      'Innovation and Business Model Transformation',
+      'Industry 4.0 and Smart Technologies',
+      'AI Governance and Responsible Innovation',
     ]
   },
   {
@@ -517,14 +577,14 @@ export const conferenceTracks = [
     title: 'Sustainability, ESG and Circular Economy',
     icon: 'fa-seedling',
     topics: [
-      'Environmental, Social & Governance (ESG) Frameworks',
-      'UN Sustainable Development Goals (SDGs) Alignment',
-      'Circular Economy Models & Waste Reduction',
-      'Green Supply Chain & Sustainable Logistics',
-      'Corporate Social Responsibility & Ethical Governance',
-      'Climate Finance, Carbon Accounting & Trading',
-      'Renewable Energy Integration in Enterprise',
-      'Resilient Ecological & Economic Systems',
+      'Environmental, Social and Governance (ESG)',
+      'Sustainable Business Models',
+      'Circular Economy and Resource Efficiency',
+      'Green Finance and Sustainable Investments',
+      'Sustainable Supply Chain Management',
+      'Corporate Social Responsibility',
+      'Climate Change and Business Resilience',
+      'Sustainable Development Goals and Responsible Business Practices',
     ]
   },
   {
@@ -532,14 +592,14 @@ export const conferenceTracks = [
     title: 'Marketing, Consumer Behaviour and Digital Engagement',
     icon: 'fa-chart-line',
     topics: [
-      'AI-Driven Consumer Analytics & Predictive Insights',
-      'Digital Consumer Behavior & Decision Dynamics',
-      'Omnichannel Customer Experience & Social Commerce',
-      'Personalization & Customer Journey Mapping',
-      'Brand Management in Digital & Virtual Ecosystems',
-      'Neuromarketing & Behavioral Economics',
-      'Ethical Marketing & Digital Consumer Privacy',
-      'MarTech Innovations & Digital Engagement Strategies',
+      'Digital Marketing and Social Media',
+      'Artificial Intelligence in Marketing',
+      'Consumer Behaviour and Experience',
+      'Customer Engagement and Relationship Management',
+      'Brand Management and Customer Loyalty',
+      'Marketing Analytics and Personalisation',
+      'E-commerce and Emerging Retail Models',
+      'Digital Branding and Market Intelligence',
     ]
   },
   {
@@ -547,14 +607,15 @@ export const conferenceTracks = [
     title: 'Finance, FinTech and Digital Economy',
     icon: 'fa-coins',
     topics: [
-      'Financial Technologies (FinTech) & RegTech Frameworks',
-      'Blockchain, Smart Contracts & Decentralized Finance (DeFi)',
-      'AI in Quantitative Investment & Risk Management',
-      'Digital Currencies & Central Bank Digital Currency (CBDC)',
-      'Sustainable Green Finance & Impact Investing',
-      'Algorithmic Trading & Predictive Financial Modeling',
-      'Financial Inclusion & Digital Payment Infrastructures',
-      'Cybersecurity & Fraud Detection in Banking',
+      'Financial Technology and Digital Banking',
+      'AI in Financial Services',
+      'Digital Payments and Financial Inclusion',
+      'Blockchain and Cryptocurrency',
+      'Investment and Wealth Management',
+      'FinTech Innovations and Start-ups',
+      'Digital Lending and Credit Analytics',
+      'Financial Markets and Risk Management',
+      'Sustainable Finance and Digital Economy',
     ]
   },
   {
@@ -562,14 +623,15 @@ export const conferenceTracks = [
     title: 'Human Capital, Smart Operations and Future-Ready Organizations',
     icon: 'fa-users',
     topics: [
-      'Future of Work & Hybrid Workforce Management',
-      'AI in Talent Acquisition & HR Predictive Analytics',
-      'Smart Operations & Industry 4.0 Integration',
-      'Organizational Resilience & Change Leadership',
-      'Employee Well-being, Diversity & Workplace Culture',
-      'Lean Operations, Agile Manufacturing & Smart Supply Chains',
-      'Human-AI Collaboration & Cognitive Augmentation',
-      'Strategic Agility & Future-Proof Corporate Governance',
+      'Human Resource Management and AI',
+      'Future of Work and Gig Economy',
+      'Leadership and Organizational Change',
+      'Talent Management and Employee Engagement',
+      'Smart Manufacturing and Operations',
+      'Supply Chain Innovation',
+      'Business Process Automation',
+      'Organizational Resilience and Agility',
+      'Workforce Transformation and Skill Development',
     ]
   },
   {
@@ -577,14 +639,15 @@ export const conferenceTracks = [
     title: 'Education, Research and Innovation Ecosystems',
     icon: 'fa-graduation-cap',
     topics: [
-      'NEP 2020 & Higher Education Systemic Transformation',
-      'AI-Enabled Pedagogies, EdTech & Immersive Learning',
-      'Startup Incubators & Venture Creation Ecosystems',
-      'Industry-Academia Co-Creation & Technology Transfer',
-      'Viksit Bharat @2047 Innovation Roadmap',
-      'Doctoral Research & Cross-Disciplinary Methodologies',
-      'Open Science, Publication Ethics & IP Governance',
-      'Youth Entrepreneurship & Social Innovation Initiatives',
+      'AI in Education and Learning',
+      'Technology-Enabled Higher Education',
+      'Research and Innovation Ecosystems',
+      'Digital Learning and Pedagogical Innovations',
+      'Entrepreneurship Education',
+      'Industry–Academia Collaboration',
+      'NEP 2020 and Educational Transformation',
+      'Research Methodology and Emerging Research Trends',
+      'Technology-Driven Skill Development',
     ]
   }
 ];
@@ -616,7 +679,7 @@ export const submissionFAQs = [
   },
   {
     question: 'Who should I contact for paper submission queries?',
-    answer: 'For any paper submission queries, please contact the organizing team at icaiset@medicaps.ac.in or call the conference secretariat.'
+    answer: 'For conference-related queries and assistance, please contact Prof. Sadiya Mansuri at +91 9284222597 or email icaiset@medicaps.ac.in.'
   }
 ];
 
@@ -634,11 +697,13 @@ export const conferenceData = {
   venueInfo,
   committeeStatus,
   committeeData,
+  conferenceCommittees,
   programChair,
   workingCommittee,
   internationalAdvisoryCommittee1,
   internationalAdvisoryCommittee2,
   previousConferences,
+  registrationUrl,
   registrationFees,
   attendeeRegistrationFees,
   conferenceVision,

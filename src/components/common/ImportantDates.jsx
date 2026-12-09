@@ -11,7 +11,7 @@ const ImportantDates = memo(() => {
       <h2 className="text-center text-white text-2xl sm:text-3xl font-extrabold uppercase tracking-wider mb-8 font-heading">
         Important Dates
       </h2>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 max-w-7xl mx-auto px-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-5 max-w-7xl mx-auto px-4">
         {importantDates.map((item, index) => (
           <div className="flex flex-col items-center p-5 bg-white/10 backdrop-blur-md rounded-2xl border border-white/10 hover:bg-white/20 transition-all duration-300 shadow-lg text-center h-full group hover:-translate-y-1" key={item.id}>
             <div className="flex items-center justify-center w-14 h-14 rounded-full bg-white/10 text-white mb-4 shadow-md transition-transform duration-300 group-hover:scale-110">
